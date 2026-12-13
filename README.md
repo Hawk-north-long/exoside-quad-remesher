@@ -123,3 +123,4 @@ Adaptive Density and guide curves control local resolution. Paint density on the
 Exoside Quad Remesher is developed and sold by Exoside. Windows, Blender, 3ds Max, Maya, ZBrush, and other product names are trademarks of their respective owners. Feature names and dialog labels may differ between the standalone app and each plugin build.
 
 <!-- m:a32359efec -->
+
